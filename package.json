@@ -1,0 +1,16 @@
+{
+  "name": "esim-ioh-zaymail-cli",
+  "version": "1.0.0",
+  "description": "CLI dan bot Telegram interaktif untuk pemesanan eSIM IOH dengan ZayMail API",
+  "type": "module",
+  "main": "src/cli.js",
+  "scripts": {
+    "start": "node src/cli.js",
+    "auto": "node src/cli.js --auto",
+    "tele": "node src/telegram.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
